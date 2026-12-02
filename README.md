@@ -255,6 +255,7 @@ Contributions are most welcome. Categories are also open to suggestions!
 - [Azure API Design](https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design)
 
 ## API Publishing
+- [IndieAPIs](https://indieapis.com/): REST API marketplace with a unified API key, per-API free tiers, and hard monthly spending caps.
 - [Mashape](https://www.mashape.com/): API Marketplace.
 
 ## API Gateways
