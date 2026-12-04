@@ -20,6 +20,7 @@ Contributions are most welcome. Categories are also open to suggestions!
 *  [API Documentation](#api-documentation)
 *  [API Clients](#api-clients)
 *  [API Debugging and Mocking](#api-debugging-and-mocking)
+* [elnemer-devtools](https://github.com/ElNeMeR70/elnemer-devtools) - Zero-dependency CLI & [browser studio](https://tools.elnemer-ai.com/dev/) for OpenAPI mock generation, cURL-to-Fetch, HAR analysis, GraphQL complexity auditing, and JSON-to-TypeScript/Zod codegen.
 *  [API Design Guides](#api-design-guides)
 *  [API Publishing](#api-publishing)
 *  [API Gateways](#api-gateways)
