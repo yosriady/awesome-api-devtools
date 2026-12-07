@@ -292,6 +292,7 @@ Contributions are most welcome. Categories are also open to suggestions!
 - [Runscope](https://www.runscope.com/): API Performance Monitoring.
 - [Ping-API](https://ping-api.com/): Automated API Testing.
 - [Streamdal](https://streamdal.com): A tool to embed privacy controls in your application code to detect PII as it enters and leaves your systems, preventing it from reaching unintended APIs, databases, data streams, or pipelines.
+- [Bittensor Subnet Cost Observatory](https://github.com/xgbtxy/bittensor-subnet-cost-observatory): Zero-dependency static observatory tracking decentralized AI subnet API pricing, latency, and emission economics.
 
 ## API Testing
 - [Assertible](https://assertible.com): Continuously test and monitor your APIs after deployments and across environments.
