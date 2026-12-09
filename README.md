@@ -37,6 +37,7 @@ Contributions are most welcome. Categories are also open to suggestions!
 - [API Blueprint](https://github.com/apiaryio/api-blueprint)
 - [JSON Schema](http://json-schema.org/)
 - [RAML](https://raml.org/)
+- [FORED.ID Audit & x402 API](https://fored.id/audit) - Instant website/API security scanner (TLS, CSP, CORS, OWASP headers) plus 218 pay-per-call verification endpoints & Streamable HTTP MCP server (`https://x402.fored.id/mcp`).
 
 ## API Specification Tools
 - [Swagger Inspector](https://swagger.io/tools/swagger-inspector/): Test and auto-generate OpenAPI documentation for any API.
