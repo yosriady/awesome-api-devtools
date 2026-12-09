@@ -281,6 +281,9 @@ Contributions are most welcome. Categories are also open to suggestions!
 - [Zuplo](https://zuplo.com/): OpenAPI-Powered API Management platform for API Development, Deployment, and Documentation. Add auth, rate-limiting, and monetization to your API in minutes.
 
 ## API Security
+
+- [FORED.ID Instant API & Site Security Audit](https://fored.id/audit): Free 10-second live TLS, HTTP security headers, speed & SEO scanner with instant 17-point automated report and 24h express API security audit.
+- [OLEG x402 API & Security Audit Suite](https://x402.fored.id): 250+ pay-per-call Base USDC HTTP 402 APIs & MCP server for OpenAPI 3.x security linting, CORS/CSP/headers/JWT/webhook auditing, and supply-chain verification.
 - [Online OpenAPI/Swagger File Security Audit](https://apisecurity.io/tools/audit/): Free online static analysis of API contract files. Upload the file and get the report.
 - [API Security checklist](https://github.com/shieldfy/API-Security-Checklist): Checklist of the most important security countermeasures when designing, testing, and releasing your API.
 - [Ory Hydra](https://github.com/ory/hydra): OAuth2 server with OpenID Connect written in Go.
