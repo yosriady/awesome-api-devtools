@@ -194,6 +194,7 @@ Contributions are most welcome. Categories are also open to suggestions!
 
 
 ## API Documentation
+- [MusePDF](https://musepdf.app/) - 76 PDF tools that run entirely in your browser; no upload, no sign-in, Apache-2.0.
 - [ReDoc](https://github.com/Rebilly/ReDoc): OpenAPI/Swagger-generated API Reference Documentation.
 - [Swagger UI](https://github.com/swagger-api/swagger-ui): Dynamically generate documentation from a Swagger-compliant API.
 - [Slate](https://github.com/lord/slate): Static site generated documentation for your API.
