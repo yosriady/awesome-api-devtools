@@ -277,6 +277,7 @@ Contributions are most welcome. Categories are also open to suggestions!
 - [Janus](https://github.com/hellofresh/janus): A lightweight API Gateway written in Go by [Hello Fresh](https://engineering.hellofresh.com).
 - [fabio](https://github.com/fabiolb/fabio): A fast, modern, zero-conf load balancing HTTP(S) router for deploying microservices managed by [consul](https://www.consul.io) by eBay.
 - [Traefik](https://github.com/containous/traefik): Træfik (pronounced like traffic) is a modern HTTP reverse proxy and load balancer written in Go.
+- [Holosol FTL](https://github.com/staccDOTsol/ftl): Open-source HTTP 402 (x402 v2) API and multi-chain JSON-RPC gateway that wraps OpenAPI endpoints, Solana, 13 EVM chains, and Zcash behind per-call USDC micropayment verification and Streamable HTTP MCP discovery.
 - [Oathkeeper](https://github.com/ory/oathkeeper): OIdentity & Access Proxy (IAP) that authorizes HTTP requests based on sets of rules. Integrates with ORY Hydra.
 - [Zuplo](https://zuplo.com/): OpenAPI-Powered API Management platform for API Development, Deployment, and Documentation. Add auth, rate-limiting, and monetization to your API in minutes.
 
