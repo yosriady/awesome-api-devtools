@@ -292,6 +292,7 @@ Contributions are most welcome. Categories are also open to suggestions!
 - [Runscope](https://www.runscope.com/): API Performance Monitoring.
 - [Ping-API](https://ping-api.com/): Automated API Testing.
 - [Streamdal](https://streamdal.com): A tool to embed privacy controls in your application code to detect PII as it enters and leaves your systems, preventing it from reaching unintended APIs, databases, data streams, or pipelines.
+- [AlertOnDown](https://alertondown.com): Multi-ASN API and uptime monitoring with 5-stage HTTP waterfalls, JSONPath assertions, SSL/RDAP & DNSBL checks, OpenTofu/Terraform provider, CLI, 8 SDKs, and hosted OAuth 2.1 MCP server (25 monitors free).
 
 ## API Testing
 - [Assertible](https://assertible.com): Continuously test and monitor your APIs after deployments and across environments.
