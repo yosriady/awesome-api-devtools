@@ -225,6 +225,9 @@ Contributions are most welcome. Categories are also open to suggestions!
 - [Insomnia](https://insomnia.rest/): REST API client for Mac, Windows, and Linux.
 - [httpy](https://github.com/knid/httpy): Programmable Command line HTTP client.
 
+### Mobile
+- [FathomPulse](https://fathompulse.app): Android API client and health-check app that imports OpenAPI, Swagger, Postman and Bruno, generates requests with automatic checks from a spec, and runs scheduled checks with alerts. Free, no account.
+
 ## API Debugging and Mocking
 
 ### Hosted
