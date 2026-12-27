@@ -333,6 +333,7 @@ Contributions are most welcome. Categories are also open to suggestions!
 - [APIsecurity.io weekly newsletter](https://apisecurity.io)
 - [Testing Web APIs](https://www.manning.com/books/testing-web-apis)
 - [The Design of Web APIs, Second Edition](https://www.manning.com/books/the-design-of-web-apis-second-edition)
+- [Catch breaking API response changes with contract fixtures](https://www.adfasten.com/blog/api-contract-drift-fixtures)
 
 ## Blogs
 - [API Evangelist](http://apievangelist.com/blog/)
