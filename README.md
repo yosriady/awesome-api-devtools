@@ -284,6 +284,7 @@ Contributions are most welcome. Categories are also open to suggestions!
 - [Online OpenAPI/Swagger File Security Audit](https://apisecurity.io/tools/audit/): Free online static analysis of API contract files. Upload the file and get the report.
 - [API Security checklist](https://github.com/shieldfy/API-Security-Checklist): Checklist of the most important security countermeasures when designing, testing, and releasing your API.
 - [Ory Hydra](https://github.com/ory/hydra): OAuth2 server with OpenID Connect written in Go.
+- [Perspective Safety Gate & OpenAPI 3.1 / SARIF MCP](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp): Drop-in Perspective API migration gateway and MCP server featuring OpenAPI 3.1.0 contract validation, API gateway/Postman exporters, and CI/CD SARIF v2.1.0 replay gates.
 
 ## API Web Scanners
 - [Cherrybomb](https://github.com/blst-security/cherrybomb): Stop half-done API specifications! Cherrybomb is a CLI tool that helps you avoid undefined user behaviour by validating your API specifications.
