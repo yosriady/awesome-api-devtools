@@ -239,6 +239,7 @@ Contributions are most welcome. Categories are also open to suggestions!
 - [Postman](https://www.getpostman.com/docs/postman/mock_servers/setting_up_mock): Desktop API client and mocking tool.
 - [Json-Server](https://github.com/typicode/json-server) Full fake REST API with zero coding.
 - [Mockoon](https://mockoon.com): Desktop API mocking tool.
+- [ProxyLens](https://github.com/robs12134/proxylens): Open-source Charles Proxy & Proxyman alternative with Live Web Inspector, Map Local/Remote mocking, selective SSL, rewrites, throttling, CLI, and 32 MCP tools.
 
 ## API Design Guides
 - [Google API Design Guide](https://cloud.google.com/apis/design/)
